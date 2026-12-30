@@ -3,7 +3,7 @@
 A Fabric mod project for Minecraft **1.21.11**.
 
 ## Requirements
-- JDK 21
+- JDK 25 to run the current Fabric Loom build plugin (the mod is still compiled for Java 21)
 - Internet access on the first build so Gradle can download Minecraft and Fabric dependencies
 
 ## Build
