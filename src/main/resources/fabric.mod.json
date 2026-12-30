@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "fleeren",
+  "version": "${version}",
+  "name": "Fleeren",
+  "description": "A Fabric mod.",
+  "authors": [
+    "Azoolotl"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.azoolotl.fleeren.Fleeren"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
