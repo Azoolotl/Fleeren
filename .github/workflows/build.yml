@@ -15,6 +15,9 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v6
 
+      - name: Restore Gradle wrapper JAR from its text-safe payload
+        run: base64 --decode gradle/wrapper/gradle-wrapper.jar.b64 > gradle/wrapper/gradle-wrapper.jar
+
       - name: Validate Gradle wrapper
         uses: gradle/actions/wrapper-validation@v6
 
